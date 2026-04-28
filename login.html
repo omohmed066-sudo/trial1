@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduGate | Student Login</title>
+    <link id="theme-link" rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-head">
+        <a href="index.html"><h1>EduGate</h1></a>
+        <button id="theme-toggle">Change Theme</button>
+    </header>
+
+    <main class="login-container">
+        <div class="login-box">
+            <h2>Student Login</h2>
+            <p>Access your courses and materials</p>
+
+            <form id="loginForm" novalidate>
+                <div class="input-group">
+                    <label for="email">University Email</label>
+                    <input type="email" id="email" placeholder="20250694@fcai.helwan.edu.eg">
+                    <span id="email-error" class="error-msg"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="••••••••">
+                    <span id="pass-error" class="error-msg"></span>
+                </div>
+
+                <button type="submit" class="btn-login">Sign In</button>
+                
+                <div class="login-footer">
+                    <a href="signup.html">Create an account</a> | 
+                    <a href="#">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="login-logic.js"></script>
+</body>
+</html>
